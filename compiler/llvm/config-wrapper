@@ -14,7 +14,7 @@ cmake -S "$BASELOC"/o/compiler/llvm/llvm-project*/llvm -B ./ -G Ninja \
     -DC_INCLUDE_DIRS="$COSMOS/include" \
     -DLLVM_ENABLE_PROJECTS="clang;clang-tools-extra"\
     -DCMAKE_BUILD_TYPE=MinSizeRel\
-    -DLLVM_TARGETS_TO_BUILD="X86;AArch64"\
+    -DLLVM_TARGETS_TO_BUILD="X86;AArch64;WebAssembly"\
     -DLLVM_PARALLEL_COMPILE_JOBS="$MAXPROC"\
     -DBUILD_SHARED_LIBS=OFF\
     -DLLVM_BUILD_STATIC=ON\
